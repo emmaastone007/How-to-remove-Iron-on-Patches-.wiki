@@ -12,4 +12,4 @@ Adhesive Remover
 
 The adhesive removers can be bought from the fabric shops or clothing aisle of the supermarket. Also, the adhesive remover must be fabric-safe. If you cannot find the adhesive remover, you can use glue removers with orange oil, but it should be liquid-based, so you can soak the fabric. We suggest that you add remover to the spray bottler for convenient usage.
 
-Then, spray or add the adhesive remover to the backside and rub it in with your fingers. You must add enough liquid that it soaks the patch. As a result, it will start loosening up the [Chenille Patches](www.elegantpatches.com/chenille-patches.php) and you can peel it off.  
+Then, spray or add the adhesive remover to the backside and rub it in with your fingers. You must add enough liquid that it soaks the patch. As a result, it will start loosening up the [Chenille Patches](https://www.elegantpatches.com/chenille-patches.php) and you can peel it off.  
